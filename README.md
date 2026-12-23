@@ -1,3 +1,3 @@
 # Rainbow Project
-A hands-on project for learning distributed version control.
+A collaborative hands-on Git project for MCA students.
 This project demonstrates distributed version control.
