@@ -1,3 +1,3 @@
 # Rainbow Project
-A collaborative Git learning project.
+A hands-on project for learning distributed version control.
 This project demonstrates distributed version control.
